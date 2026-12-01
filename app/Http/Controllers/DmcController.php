@@ -11,7 +11,7 @@ use Artesaos\SEOTools\Facades\OpenGraph;
  *
  * Primary keyword "dmc marrakech". Baseline, Google Morocco desktop,
  * non-personalised, 2026-11-24: positions #15 / #18 / #15 across three
- * checks (page 2). Research and spec: docs/seo/dmc-marrakech-benchmarking/
+ * checks (page 2). Research and spec: docs/_archive/2026-11/dmc-marrakech-benchmarking/
  * (reports 12–18; implementation in 21).
  *
  * Copy lives in resources/content/dmc-marrakech/{en,fr}.php so both language

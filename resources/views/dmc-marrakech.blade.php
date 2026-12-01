@@ -3,7 +3,7 @@
 {{-- /dmc-marrakech (EN) + /fr/dmc-marrakech (FR). One template; copy comes from
      resources/content/dmc-marrakech/{en,fr}.php via DmcController. Title, meta,
      canonical, hreflang and OG are set in the controller (SEOMeta/OpenGraph);
-     these @section values are fallbacks only. Spec: docs/seo/dmc-marrakech-benchmarking/16. --}}
+     these @section values are fallbacks only. Spec: docs/_archive/2026-11/dmc-marrakech-benchmarking/16. --}}
 @section('title', $c['meta']['title'])
 @section('description', $c['meta']['description'])
 @section('keywords', implode(', ', $keywords))
@@ -11,7 +11,7 @@
 
 @php
     $imgDir = 'assets/img/dmc-marrakech/dmc-marrakech-';
-    // Generated widths per image family (see docs/seo/dmc-marrakech-benchmarking/22).
+    // Generated widths per image family (see docs/_archive/2026-11/dmc-marrakech-benchmarking/22).
     $sets = [
         'hero'   => [[640, 960, 1280], 1280 / 528],
         'tile'   => [[400, 600], 4 / 3],

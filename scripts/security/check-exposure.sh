@@ -23,7 +23,7 @@ BLOCKED=(
   /vite.config.js /purgecss.config.js /phpunit.xml /artisan
   /clear_opcache.php /readme.html /license.txt /error_log
   /LEADS_AUDIT_REPORT.md /README.md /SEO_FIX_REPORT.md /problemes.md
-  /docs/reports/SEO_AUDIT_2026-09-28.md /docs/seo-fix/IMPLEMENTATION_PLAN.md
+  /docs/README.md /docs/OPEN_TASKS.md /docs/_archive/2026-09/SEO_AUDIT_2026-09-28.md
   /seo_audit.py /find_alt.py /Mounir /Mounir.pub
   /vendor/autoload.php /vendor/composer/installed.json
   /config/database.php /routes/web.php /app/Models/Tour.php

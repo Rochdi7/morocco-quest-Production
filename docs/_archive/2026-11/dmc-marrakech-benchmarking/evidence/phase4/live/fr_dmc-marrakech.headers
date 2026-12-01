@@ -1,0 +1,20 @@
+HTTP/1.1 404 Not Found
+Date: Wed, 25 Nov 2026 11:56:55 GMT
+Server: Apache
+Cache-Control: no-cache, private
+Set-Cookie: XSRF-TOKEN=eyJpdiI6ImUxSkpnU0k5YnFrTUlEREh2L004dGc9PSIsInZhbHVlIjoieTYrR3pjZ0ZXNjEwVWZoWGw2a24ra1dOMGZXc0NHMTBnenFVZmRhZWIyQlBBWnBMUk1QUVZ2RDdRQTdmREtZN1NCUEtLL3JvTUVhNitudkxqNzJCSFBZZzB6cVN2UWkvT2hpOHFOL1RUZXIvUy9pUHp5cGloUjZwL2R6RDd3MkEiLCJtYWMiOiJhNDdmYTNjNjhmNjZlNjFhYjQ3NDJmNjQ5Yjk2NDM4OWM5Mzg1NWRlMzZkNWMwNTc0MTMxMTRiZjg1NWYwZGY3IiwidGFnIjoiIn0%3D; expires=Wed, 25 Nov 2026 13:56:55 GMT; Max-Age=7200; path=/; secure; samesite=lax
+Set-Cookie: morocco_quest_session=eyJpdiI6IjZJclZMYWIwL1FmV2RDa0FTNUZMeEE9PSIsInZhbHVlIjoiMmhaS2xoWXhVOW93K3E1d2syWDNBU1FGeHhLSS91Qlh0NCtYbTFDY2EzWWttRVVmZzczT0xLQXBscmVHVFU4VFRBaElEZ0xCZkNndFFWTTk4NFNqcWVsMVl2dW00VjVRekhGTnlxcG1UYXk4Sm8xTXFYQ2d1SFlGOTY3WlFBRlkiLCJtYWMiOiJjMGE2ODFhYWQ1NjlmNmY1YjNmMTdjMTA3ZjFlZDNmZmYyNzgyYTFkNTE3NmJiZmExNGZhYWYyNGZkZjMwYjZlIiwidGFnIjoiIn0%3D; expires=Wed, 25 Nov 2026 13:56:55 GMT; Max-Age=7200; path=/; secure; httponly; samesite=lax
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+X-Frame-Options: SAMEORIGIN
+X-Content-Type-Options: nosniff
+Referrer-Policy: strict-origin-when-cross-origin
+Cross-Origin-Opener-Policy: same-origin-allow-popups
+Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+Content-Security-Policy: frame-ancestors 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests
+Vary: Accept-Encoding,User-Agent
+X-Newfold-Cache-Level: 2
+X-Endurance-Cache-Level: 3
+X-nginx-cache: WordPress
+Transfer-Encoding: chunked
+Content-Type: text/html; charset=UTF-8
+

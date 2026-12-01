@@ -1,0 +1,23 @@
+HTTP/1.1 200 OK
+Date: Wed, 25 Nov 2026 11:56:54 GMT
+Server: Apache
+Cache-Control: no-cache, private
+X-Page-Cache: hit
+Set-Cookie: XSRF-TOKEN=eyJpdiI6ImZFSG1hNDFWZm5COUY0ZVJZZGFuQWc9PSIsInZhbHVlIjoiblpNaWVvN1NvYmM2Nm9iNHdwS1dzNUM5Vm9BNWJCQ0xUdDJKVWNJekVLYkVyekFaUWNNRncwM2RNeXM0dFdMWDM2OWxEN1lIK0JUMnZZYlRHSDUreHJNTDBLdU1paFZqZENyTlc3WUZiRVpFZVlwM0d6L0taQTR4Y3RYbjc2WC8iLCJtYWMiOiI4NTE1NDU1NGRjZDczM2IzMWVmYTQxYTVhNzBkOWYxMjgxNDBlMzY5MGUxMDNhYzNkODgyMDEwMmIwOTNmMTZlIiwidGFnIjoiIn0%3D; expires=Wed, 25 Nov 2026 13:56:54 GMT; Max-Age=7200; path=/; secure; samesite=lax
+Set-Cookie: morocco_quest_session=eyJpdiI6Im5Tc3EySE8rSzlYakgyVzBTZTZsdEE9PSIsInZhbHVlIjoiVWdmRjlzejFlNmdyc3JUNXVHc2JWZkNHYU4xTHBvMHh0SXRiUGtyeGppdVhvall2R01CakRZQ3ZLeVFNTzM2Nyt2dmNFdXUxeTZaM1hRcGdDTHF4YkF2b1AydzdneHZMSDB6aEp5T2lUZnpHRkt4ZjNRY0lsTUhpenVTYU85LzAiLCJtYWMiOiJkNWFjODgwMWFiMjEzN2QxN2RkN2M3MTUyNjAxOTg0ZjdiNWY2Y2IwMDQwZDlmYWNhZmQ2MzdlODU4MmY1OGU0IiwidGFnIjoiIn0%3D; expires=Wed, 25 Nov 2026 13:56:54 GMT; Max-Age=7200; path=/; secure; httponly; samesite=lax
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+X-Frame-Options: SAMEORIGIN
+X-Content-Type-Options: nosniff
+Referrer-Policy: strict-origin-when-cross-origin
+Cross-Origin-Opener-Policy: same-origin-allow-popups
+Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+Content-Security-Policy: frame-ancestors 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests
+Cache-Control: max-age=7200
+Expires: Wed, 25 Nov 2026 13:56:54 GMT
+Vary: Accept-Encoding,User-Agent
+X-Newfold-Cache-Level: 2
+X-Endurance-Cache-Level: 3
+X-nginx-cache: WordPress
+Transfer-Encoding: chunked
+Content-Type: text/html; charset=UTF-8
+

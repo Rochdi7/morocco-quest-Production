@@ -9,7 +9,7 @@ use Tests\TestCase;
 /**
  * /dmc-marrakech (EN) and /fr/dmc-marrakech (FR): language pair, canonical,
  * hreflang reciprocity and structured-data rules from
- * docs/seo/dmc-marrakech-benchmarking/21-implementation-report.md.
+ * docs/_archive/2026-11/dmc-marrakech-benchmarking/21-implementation-report.md.
  */
 class DmcMarrakechPageTest extends TestCase
 {

@@ -81,7 +81,7 @@ Overviews / ChatGPT / Perplexity, sitemap analysis, and more. Industry-aware
 - `seo-page` — single-page deep analysis
 
 **Project context:** Reports from SEO audit runs are saved in
-`docs/reports/`. Start there before re-running a full audit.
+`docs/` (index: `docs/README.md`, open work: `docs/OPEN_TASKS.md`). Start there before re-running a full audit.
 
 ---
 

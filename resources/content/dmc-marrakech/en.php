@@ -7,7 +7,7 @@
 | Rendered by resources/views/dmc-marrakech.blade.php via DmcController.
 | The French version lives in fr.php with the same keys.
 |
-| Copy rules (docs/seo/dmc-marrakech-benchmarking/16 + 19):
+| Copy rules (docs/_archive/2026-11/dmc-marrakech-benchmarking/16 + 19):
 |  - Only company facts that Morocco Quest already publishes (founding year,
 |    founder, Gueliz office, contact details, public review profiles).
 |  - No licence numbers, memberships, client names, volumes or testimonials
