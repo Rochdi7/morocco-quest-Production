@@ -17,11 +17,14 @@
 - Sitemap `lastmod` committed: `c7eb4cc` (not deployed).
 - T-41 reviewed → on hold; the tag page is orphaned, noindex, has no backlinks; Semrush last saw it 6 Nov. See `_archive/2026-12/t41-tag-morocco-dmc-redirect-review.md`.
 - A Google Maps place "Morocco Quest DMC" already exists → claim it, don't create one.
-- Checklist for Mounir (FR): [CHECKLIST_MOUNIR_DMC_2026-12.md](CHECKLIST_MOUNIR_DMC_2026-12.md).
+- Checklist for Mounir (FR, ready to send): [CHECKLIST_MOUNIR_DMC_2026-12.pdf](CHECKLIST_MOUNIR_DMC_2026-12.pdf) / .docx (builder: `_archive/2026-12/checklist-build/`).
 - Ranking procedure: [`skills/dmc-rank-tracking.md`](../skills/dmc-rank-tracking.md); log [`DMC_RANK_LOG.csv`](../DMC_RANK_LOG.csv). B1 = not in Semrush top 100 in US/UK/FR for MQ (EN + FR) or Local Morocco Tours.
 
 ## Semrush usage
-≈ 1,100 units (38,590 left) + follow-up ≈ 40 units of successful calls; balance read 36,440 afterwards — check whether failed / no-data calls are billed or another tool shares the key. Data: [`_archive/2026-12/semrush-keywords-2026-12-10.csv`](../_archive/2026-12/semrush-keywords-2026-12-10.csv).
+This project: 1,120 units on 10 Dec (39,670 → 36,440 overall). The other 2,110 units were spent at the same time by two other Claude Code sessions sharing the user-level Semrush key (Local Morocco Tours projects: 10 + 2,100, 16:57–17:15 UTC). Failed / no-data calls cost 0. Data: [`_archive/2026-12/semrush-keywords-2026-12-10.csv`](../_archive/2026-12/semrush-keywords-2026-12-10.csv).
+
+## Deploy prep
+`c7eb4cc` runbook (diff, impact, smoke test, rollback): `_archive/2026-12/deploy-c7eb4cc-runbook.md`. Not deployed.
 
 ## Milestones
 M0 baseline 20 Dec · M1 GBP + listings 15 Jan (top 20 ×3) · M2 proof + 8–10 links 28 Feb (top 15) · M3 30 Apr (top 10 in ≥ 2/3 runs).

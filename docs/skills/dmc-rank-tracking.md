@@ -16,10 +16,22 @@ Repeatable procedure. Results go in [`docs/DMC_RANK_LOG.csv`](../DMC_RANK_LOG.cs
 - Do not change the DMC title, meta description, URL or copy because of a single measurement. Act on the median of 3.
 
 ## Methods (in order of preference)
-1. **Semrush Position Tracking** (needs approval to create the project; uses the plan's tracked-keyword quota + ~100 API units per keyword per read). Project morocco-quest.com, one campaign per market (Google desktop US / UK / France), competitor `www.local-morocco-tours.com`. Read `tracking_position_organic` weekly and `tracking_landing_pages_organic` to see EN vs FR URL.
+1. **Semrush Position Tracking** (needs approval to create the project; uses the plan's tracked-keyword quota + ~100 API units per keyword per read). Project morocco-quest.com, one campaign with three targets (Google desktop US / UK / France), competitor `www.local-morocco-tours.com`. Read weekly in the web interface; `tracking_position_organic` + `tracking_landing_pages_organic` (EN vs FR URL) through the API monthly. Quota below.
 2. **Google Search Console** (after T-08): Performance → Query *exactly* `dmc marrakech` → Countries (US, UK, France) → Pages tab. Record average position and impressions per page for the last 7 days. MQ only.
 3. **Manual check by a person** (allowed: a human search, not a bot): signed-out private window, one query at a time, with `&gl=us&hl=en`, `&gl=gb&hl=en` or `&gl=fr&hl=fr` added to the Google URL, scroll pages 1–2, save a screenshot. If the person has a Google Ads account, the **Ad Preview and Diagnosis** tool gives the same result for a chosen country without personalisation. Note: `gl` is an approximation of the country.
 4. **Semrush keyword snapshot** (`resource_organic`, filter keyword contains "dmc", per database): cheap, but the database updates irregularly; use it as a monthly cross-check, not for the 3 baseline runs.
+
+## Semrush Position Tracking — quota (proposal, not created)
+Quota rule: 1 tracked keyword = 1 keyword × 1 location × 1 device. Competitors (up to 20) use no keyword quota. One campaign per project; extra locations are added as targets.
+
+| Setup | Keywords × markets | Quota |
+|---|---|---|
+| Minimum | `dmc marrakech` × US-en, UK-en, FR-fr (desktop) | **3** |
+| **Recommended (smallest useful)** | minimum + `morocco dmc` × US, UK + `dmc maroc` × FR + `séminaire marrakech` × FR | **7** |
+| Optional | + `dmc marrakech` × Morocco-en, Morocco-fr (the market of the Nov checks) | 9 |
+
+Competitors (free): `www.local-morocco-tours.com`, `dmc-marrakech.com`, `dmcmarrakech.com`, `your-morocco-dmc.com`, `visitmoroccodmc.com`. EN vs FR URL comes from the landing-pages view (no extra quota).
+API cost: `tracking_position_organic` = 100 units per tracked keyword per read → 7 keywords ≈ 700 units per read. **Read weekly in the Semrush web interface (no API units); pull through the API once a month for the log (≈ 700 units).**
 
 ## Baseline (3 measurements)
 | # | Date | Method | Status |

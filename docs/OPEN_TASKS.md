@@ -11,7 +11,7 @@ Update this file when a task changes; don't start a new list.
 | — | Category URLs with spaces (`/tours/type/Art%20Tours`, Classical, Garden) → slugs + 301 + sitemap | Not done (3 in sitemap) |
 | — | Remove demo products from `TourSeeder.php` / `ActivitySeeder.php` (they 404 live) | Not done |
 | T-38 | French header / footer on `/fr/dmc-marrakech` (optional) | Not done |
-| T-40 | Sitemap `lastmod` for both DMC pages | **Committed `c7eb4cc` (10 Dec)** — deploy needs approval |
+| T-40 | Sitemap `lastmod` for both DMC pages | **Committed `c7eb4cc` (10 Dec)**; runbook `_archive/2026-12/deploy-c7eb4cc-runbook.md` — deploy needs approval |
 | T-41 | 301 `/tag/morocco-dmc` → `/dmc-marrakech` | **On hold (10 Dec review):** orphan, noindex, no backlinks; implement only if GSC URL Inspection shows it still indexed (`_archive/2026-12/t41-…md`) |
 | T-36 | Site-wide LCP: render-blocking CSS + preloader overlay | Not done |
 | — | Font Awesome Pro subset (1–1.4 MB per inner page) | Not done |
@@ -20,7 +20,7 @@ Update this file when a task changes; don't start a new list.
 | # | Task | Status |
 |---|---|---|
 | T-08 | Give Search Console access to the CodeSommet service account — or export Queries/Pages/Countries, 28 d vs prev. and 3 m vs prev. | **Not done** (checked 10 Dec: still only local-morocco-tours.com) — blocks the GSC diagnosis |
-| T-12/13/14 | **Claim** (don't create — a Maps place "Morocco Quest DMC" already exists) the Google Business Profile, optimise it, ask clients for reviews | Not done — checklist sent: `2026-12/CHECKLIST_MOUNIR_DMC_2026-12.md` |
+| T-12/13/14 | **Claim** (don't create — a Maps place "Morocco Quest DMC" already exists) the Google Business Profile, optimise it, ask clients for reviews | Not done — checklist ready to send: `2026-12/CHECKLIST_MOUNIR_DMC_2026-12.pdf` |
 | T-15 | Apply to the Visit Marrakech MICE DMC directory | Not done |
 | T-11 → T-18 | Licence number + legal entity → add to facts bar and schema | Waiting |
 | T-16 → T-17 | 2–3 real case studies → publish EN + FR (slot ready) | Waiting |
