@@ -1,0 +1,230 @@
+{
+  "property": "https://morocco-quest.com/",
+  "total": 6,
+  "results": [
+    {
+      "url": "https://morocco-quest.com/dmc-marrakech",
+      "property": "https://morocco-quest.com/",
+      "index_status": {
+        "verdict": "PASS",
+        "coverage_state": "Submitted and indexed",
+        "robots_txt_state": "ALLOWED",
+        "indexing_state": "INDEXING_ALLOWED",
+        "page_fetch_state": "SUCCESSFUL",
+        "last_crawl_time": "2026-11-29T16:27:31Z",
+        "crawled_as": "MOBILE",
+        "referring_urls": [
+          "https://morocco-quest.com/category/event-planning",
+          "https://morocco-quest.com/blog/the-ultimate-guide-to-morocco-quest-multi-day-tours-private-luxury-journeys-across-morocco",
+          "https://morocco-quest.com/sitemap.xml"
+        ]
+      },
+      "crawl_info": null,
+      "canonical": {
+        "google_canonical": "https://morocco-quest.com/dmc-marrakech",
+        "user_canonical": "https://morocco-quest.com/dmc-marrakech",
+        "match": true
+      },
+      "mobile_usability": {
+        "verdict": "VERDICT_UNSPECIFIED",
+        "issues": []
+      },
+      "rich_results": {
+        "verdict": "PASS",
+        "detected_items": [
+          {
+            "type": "Breadcrumbs",
+            "items": [
+              {
+                "name": "Unnamed item",
+                "issues": []
+              }
+            ]
+          }
+        ]
+      },
+      "verdict": "PASS",
+      "error": null
+    },
+    {
+      "url": "https://morocco-quest.com/fr/dmc-marrakech",
+      "property": "https://morocco-quest.com/",
+      "index_status": {
+        "verdict": "PASS",
+        "coverage_state": "Submitted and indexed",
+        "robots_txt_state": "ALLOWED",
+        "indexing_state": "INDEXING_ALLOWED",
+        "page_fetch_state": "SUCCESSFUL",
+        "last_crawl_time": "2026-11-29T16:29:31Z",
+        "crawled_as": "MOBILE",
+        "referring_urls": [
+          "https://morocco-quest.com/dmc-marrakech"
+        ]
+      },
+      "crawl_info": null,
+      "canonical": {
+        "google_canonical": "https://morocco-quest.com/fr/dmc-marrakech",
+        "user_canonical": "https://morocco-quest.com/fr/dmc-marrakech",
+        "match": true
+      },
+      "mobile_usability": {
+        "verdict": "VERDICT_UNSPECIFIED",
+        "issues": []
+      },
+      "rich_results": {
+        "verdict": "PASS",
+        "detected_items": [
+          {
+            "type": "Breadcrumbs",
+            "items": [
+              {
+                "name": "Unnamed item",
+                "issues": []
+              }
+            ]
+          }
+        ]
+      },
+      "verdict": "PASS",
+      "error": null
+    },
+    {
+      "url": "https://morocco-quest.com/tag/morocco-dmc",
+      "property": "https://morocco-quest.com/",
+      "index_status": {
+        "verdict": "NEUTRAL",
+        "coverage_state": "Excluded by \u2018noindex\u2019 tag",
+        "robots_txt_state": "ALLOWED",
+        "indexing_state": "BLOCKED_BY_META_TAG",
+        "page_fetch_state": "SUCCESSFUL",
+        "last_crawl_time": "2026-12-01T13:41:20Z",
+        "crawled_as": "MOBILE",
+        "referring_urls": [
+          "https://morocco-quest.com/category/event-planning"
+        ]
+      },
+      "crawl_info": null,
+      "canonical": {
+        "google_canonical": "https://morocco-quest.com/tag/morocco-dmc",
+        "user_canonical": "https://morocco-quest.com/tag/morocco-dmc",
+        "match": true
+      },
+      "mobile_usability": {
+        "verdict": "VERDICT_UNSPECIFIED",
+        "issues": []
+      },
+      "rich_results": null,
+      "verdict": "NEUTRAL",
+      "error": null
+    },
+    {
+      "url": "https://morocco-quest.com/tag/marrakech-dmc",
+      "property": "https://morocco-quest.com/",
+      "index_status": {
+        "verdict": "NEUTRAL",
+        "coverage_state": "Excluded by \u2018noindex\u2019 tag",
+        "robots_txt_state": "ALLOWED",
+        "indexing_state": "BLOCKED_BY_META_TAG",
+        "page_fetch_state": "SUCCESSFUL",
+        "last_crawl_time": "2026-11-25T05:27:32Z",
+        "crawled_as": "MOBILE",
+        "referring_urls": [
+          "https://morocco-quest.com/blog/the-ultimate-guide-to-morocco-quest-multi-day-tours-private-luxury-journeys-across-morocco",
+          "https://morocco-quest.com/blog/is-morocco-safe-for-american-travelers-in-2026",
+          "https://morocco-quest.com/blog/the-gnawa-museum-marrakech-spiritual-music"
+        ]
+      },
+      "crawl_info": null,
+      "canonical": {
+        "google_canonical": "https://morocco-quest.com/tag/marrakech-dmc",
+        "user_canonical": "https://morocco-quest.com/tag/marrakech-dmc",
+        "match": true
+      },
+      "mobile_usability": {
+        "verdict": "VERDICT_UNSPECIFIED",
+        "issues": []
+      },
+      "rich_results": null,
+      "verdict": "NEUTRAL",
+      "error": null
+    },
+    {
+      "url": "https://morocco-quest.com/",
+      "property": "https://morocco-quest.com/",
+      "index_status": {
+        "verdict": "PASS",
+        "coverage_state": "Submitted and indexed",
+        "robots_txt_state": "ALLOWED",
+        "indexing_state": "INDEXING_ALLOWED",
+        "page_fetch_state": "SUCCESSFUL",
+        "last_crawl_time": "2026-12-08T16:28:33Z",
+        "crawled_as": "MOBILE",
+        "referring_urls": [
+          "https://morocco-quest.com/sitemap.xml"
+        ]
+      },
+      "crawl_info": null,
+      "canonical": {
+        "google_canonical": "https://morocco-quest.com/",
+        "user_canonical": "https://morocco-quest.com/",
+        "match": true
+      },
+      "mobile_usability": {
+        "verdict": "VERDICT_UNSPECIFIED",
+        "issues": []
+      },
+      "rich_results": null,
+      "verdict": "PASS",
+      "error": null
+    },
+    {
+      "url": "https://morocco-quest.com/destination-management-company",
+      "property": "https://morocco-quest.com/",
+      "index_status": {
+        "verdict": "PASS",
+        "coverage_state": "Submitted and indexed",
+        "robots_txt_state": "ALLOWED",
+        "indexing_state": "INDEXING_ALLOWED",
+        "page_fetch_state": "SUCCESSFUL",
+        "last_crawl_time": "2026-11-13T08:34:42Z",
+        "crawled_as": "MOBILE",
+        "referring_urls": [
+          "https://morocco-quest.com/category/morocco-travel-1"
+        ]
+      },
+      "crawl_info": null,
+      "canonical": {
+        "google_canonical": "https://morocco-quest.com/destination-management-company",
+        "user_canonical": "https://morocco-quest.com/destination-management-company",
+        "match": true
+      },
+      "mobile_usability": {
+        "verdict": "VERDICT_UNSPECIFIED",
+        "issues": []
+      },
+      "rich_results": {
+        "verdict": "PASS",
+        "detected_items": [
+          {
+            "type": "Breadcrumbs",
+            "items": [
+              {
+                "name": "Unnamed item",
+                "issues": []
+              }
+            ]
+          }
+        ]
+      },
+      "verdict": "PASS",
+      "error": null
+    }
+  ],
+  "summary": {
+    "pass": 4,
+    "fail": 0,
+    "neutral": 2,
+    "error": 0
+  },
+  "error": null
+}

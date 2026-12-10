@@ -20,6 +20,13 @@
 - Checklist for Mounir (FR, ready to send): [CHECKLIST_MOUNIR_DMC_2026-12.pdf](CHECKLIST_MOUNIR_DMC_2026-12.pdf) / .docx (builder: `_archive/2026-12/checklist-build/`).
 - Ranking procedure: [`skills/dmc-rank-tracking.md`](../skills/dmc-rank-tracking.md); log [`DMC_RANK_LOG.csv`](../DMC_RANK_LOG.csv). B1 = not in Semrush top 100 in US/UK/FR for MQ (EN + FR) or Local Morocco Tours.
 
+## 10 Dec — GSC access (real data)
+Full diagnosis: `_archive/2026-12/gsc-diagnosis-2026-12-10.md`.
+- Clicks 42 → 27, impressions 1,929 → 2,315, avg position 18.9 → 32.2. Clicks from hidden (rare) queries fell 35 → 17; homepage 16 → 7 (impressions halved). Visible brand clicks unchanged. International clicks down (US 7 → 2), Morocco up (15 → 17).
+- **"dmc marrakech" (28 d):** `/fr/dmc-marrakech` pos **16.0** in Morocco, 4 clicks (week of 30 Nov: 13.9); `/dmc-marrakech` 27.0 (MA), 12 (UK/FR, 1–2 impr), 60 (US). Homepage pos 1–3 in some weeks = most likely the Business Profile in the map pack.
+- Both DMC pages indexed (crawled 29 Nov); sitemap resubmitted 2 Dec, 0 errors. **T-41 closed:** tag page excluded by noindex, no impressions after 1 Dec.
+- Business Profile (user screenshot): exists, 3.7★ / 3 reviews, phone +49 (site +212), managed by another account → checklist updated.
+
 ## Semrush usage
 This project: 1,120 units on 10 Dec (39,670 → 36,440 overall). The other 2,110 units were spent at the same time by two other Claude Code sessions sharing the user-level Semrush key (Local Morocco Tours projects: 10 + 2,100, 16:57–17:15 UTC). Failed / no-data calls cost 0. Data: [`_archive/2026-12/semrush-keywords-2026-12-10.csv`](../_archive/2026-12/semrush-keywords-2026-12-10.csv).
 

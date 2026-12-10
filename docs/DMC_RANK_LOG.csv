@@ -7,5 +7,10 @@ date,baseline,method,market,query,mq_en_dmc_marrakech,mq_fr_dmc_marrakech,mq_oth
 2026-12-10,B1,Semrush resource_organic,UK,dmc marrakech,>100,>100,,>100,,,,,no MQ rankings at all in Semrush UK; LMT has no dmc keywords
 2026-12-10,B1,Semrush resource_organic,FR,dmc marrakech,>100,>100,,>100,,,,,no MQ rankings at all in Semrush FR; LMT has no dmc keywords
 2026-12-10,B1,Google live (Playwright),MA-en / FR-fr,dmc marrakech,not measured,not measured,,not measured,,,,,CAPTCHA on all queries; no bypass; method retired
+2026-12-08,B1 (GSC),GSC 28 d avg position (11 Nov–8 Dec),MA,dmc marrakech,27.0 (48 impr),16.0 (36 impr; 4 clicks),homepage 1.7 (3 impr; likely Business Profile in map pack),n/a (public SERP only),likely yes,likely yes (via homepage),,,GSC by page x country
+2026-12-08,B1 (GSC),GSC 28 d avg position (11 Nov–8 Dec),US,dmc marrakech,60.0 (4 impr),no impressions,homepage 4.5 (2 impr),n/a,,,,,
+2026-12-08,B1 (GSC),GSC 28 d avg position (11 Nov–8 Dec),UK,dmc marrakech,12.0 (2 impr),no impressions,,n/a,,,,,very low volume
+2026-12-08,B1 (GSC),GSC 28 d avg position (11 Nov–8 Dec),FR,dmc marrakech,12.0 (1 impr),no impressions,,n/a,,,,,very low volume
+2026-12-08,B1 (GSC),GSC weekly avg position,MA,dmc marrakech,w/c 30 Nov: 40.8,w/c 30 Nov: 13.9 (4 clicks),,n/a,,,,,FR page preferred for Morocco since the rebuild
 2026-12-17,B2,,US / UK / FR,dmc marrakech,,,,,,,,,
 2026-12-24,B3,,US / UK / FR,dmc marrakech,,,,,,,,,

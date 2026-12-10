@@ -1,6 +1,8 @@
 # T-41 — Should `/tag/morocco-dmc` redirect to `/dmc-marrakech`? (10 Dec 2026)
 
-**Decision: not now.** Keep the noindex. Re-check with GSC URL Inspection once T-08 is done; implement the 301 only if Google still has the tag page indexed or shows it for DMC queries.
+**Update 10 Dec (GSC access granted): CLOSED — no redirect.** URL Inspection: "Excluded by 'noindex' tag", last crawl 1 Dec 2026, Google canonical = self; last impression 1 Dec, none after. Trigger step 2 applies.
+
+**Original decision: not now.** Keep the noindex. Re-check with GSC URL Inspection once T-08 is done; implement the 301 only if Google still has the tag page indexed or shows it for DMC queries.
 
 ## Findings
 | Check | Result | Source |

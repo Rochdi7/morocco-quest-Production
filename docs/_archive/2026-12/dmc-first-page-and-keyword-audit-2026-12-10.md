@@ -15,6 +15,8 @@ Raw Semrush data: [`semrush-keywords-2026-12-10.csv`](semrush-keywords-2026-12-1
 
 ## A. GSC traffic diagnosis (clicks −36 %, impressions +20 %)
 
+> **Superseded** by real GSC data: [`gsc-diagnosis-2026-12-10.md`](gsc-diagnosis-2026-12-10.md).
+
 From the screenshot: 27 clicks (previous ≈ 42), 2.32K impressions (previous ≈ 1.93K). CTR ≈ 1.2 % (previous ≈ 2.2 %). Homepage 7 clicks (previous ≈ 16), so the homepage explains about 9 of the ~15 lost clicks.
 
 **What the data supports**
