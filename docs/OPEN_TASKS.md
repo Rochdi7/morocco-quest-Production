@@ -1,6 +1,6 @@
 # Open tasks
 
-**Last checked:** 2026-12-01 (live site + repo). Replaces the task lists in the archived reports (main source: `_archive/2026-11/dmc-marrakech-benchmarking/24-master-review-and-agent-tasks.md`, task numbers T-xx below).
+**Last checked:** 2026-12-10 (live site + repo + Semrush). Plan and milestones: `_archive/2026-12/dmc-first-page-and-keyword-audit-2026-12-10.md`. Replaces the task lists in the archived reports (main source: `_archive/2026-11/dmc-marrakech-benchmarking/24-master-review-and-agent-tasks.md`, task numbers T-xx below).
 Update this file when a task changes; don't start a new list.
 
 ## 1. Code — CodeSommet (no owner input needed)
@@ -11,14 +11,16 @@ Update this file when a task changes; don't start a new list.
 | — | Category URLs with spaces (`/tours/type/Art%20Tours`, Classical, Garden) → slugs + 301 + sitemap | Not done (3 in sitemap) |
 | — | Remove demo products from `TourSeeder.php` / `ActivitySeeder.php` (they 404 live) | Not done |
 | T-38 | French header / footer on `/fr/dmc-marrakech` (optional) | Not done |
+| T-40 | Sitemap `lastmod` for both DMC pages | **Committed `c7eb4cc` (10 Dec)** — deploy needs approval |
+| T-41 | 301 `/tag/morocco-dmc` → `/dmc-marrakech` | **On hold (10 Dec review):** orphan, noindex, no backlinks; implement only if GSC URL Inspection shows it still indexed (`_archive/2026-12/t41-…md`) |
 | T-36 | Site-wide LCP: render-blocking CSS + preloader overlay | Not done |
 | — | Font Awesome Pro subset (1–1.4 MB per inner page) | Not done |
 
 ## 2. Needs Mounir (owner)
 | # | Task | Status |
 |---|---|---|
-| T-08 | Give Search Console access to the CodeSommet service account | **Not done** (account still sees only local-morocco-tours.com) |
-| T-12/13/14 | Create / claim Google Business Profile "Morocco Quest DMC" (Gueliz), optimise it, ask clients for reviews | Not done |
+| T-08 | Give Search Console access to the CodeSommet service account — or export Queries/Pages/Countries, 28 d vs prev. and 3 m vs prev. | **Not done** (checked 10 Dec: still only local-morocco-tours.com) — blocks the GSC diagnosis |
+| T-12/13/14 | **Claim** (don't create — a Maps place "Morocco Quest DMC" already exists) the Google Business Profile, optimise it, ask clients for reviews | Not done — checklist sent: `2026-12/CHECKLIST_MOUNIR_DMC_2026-12.md` |
 | T-15 | Apply to the Visit Marrakech MICE DMC directory | Not done |
 | T-11 → T-18 | Licence number + legal entity → add to facts bar and schema | Waiting |
 | T-16 → T-17 | 2–3 real case studies → publish EN + FR (slot ready) | Waiting |
@@ -43,5 +45,6 @@ Update this file when a task changes; don't start a new list.
 | T-07 | One real quote request from EN and FR DMC pages | Not confirmed |
 | T-09 | Request indexing of both DMC pages, resubmit sitemap | Not confirmed |
 | T-37 | PageSpeed + Rich Results test on production | Not done |
-| T-39 | SERP check "dmc marrakech", "morocco dmc", "agence réceptive marrakech" — 3 runs, mid-December | Planned |
+| T-39 | Ranking baseline B1–B3 for "dmc marrakech" (US/UK/FR, MQ EN+FR, Local Morocco Tours) — procedure `skills/dmc-rank-tracking.md`, log `DMC_RANK_LOG.csv` | B1 recorded 10 Dec (Semrush); B2 17 Dec, B3 24 Dec. Automated Google scraping retired (CAPTCHA). Semrush Position Tracking project: needs approval |
+| T-42 | Add DMC services to the Tripadvisor listing; list on 1dmcworld and other DMC directories (4/10 page-1 results are listings) | Not started |
 | T-28 … T-35 | Links: partner agencies, venues, Tripadvisor listing, Cvent, DMC directories, 2 blog posts, trade press | Not started |

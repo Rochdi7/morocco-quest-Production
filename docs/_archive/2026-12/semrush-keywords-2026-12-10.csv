@@ -1,0 +1,56 @@
+keyword,db,volume,kd,cpc,competition,intent_code,trend_note,target_url,mq_position_semrush
+dmc marrakech,us,30,7,11.77,0.75,0,flat ~low; one small spike,/dmc-marrakech,not in top 100
+dmc marrakech,uk,20,0,2.69,0.80,,,/dmc-marrakech,no data
+dmc marrakech,fr,20,0,1.25,0.54,,flat,/fr/dmc-marrakech,no data
+marrakech dmc,us,20,0,0,0.33,,,/dmc-marrakech,not in top 100
+marrakech dmc,uk,20,0,0,1.00,,,/dmc-marrakech,no data
+dmc morocco,us,30,12,5.74,0.20,"1,3",declining,/dmc-marrakech,not in top 100
+dmc morocco,uk,10,0,4.33,0.58,,,/dmc-marrakech,no data
+morocco dmc,us,260,0,6.24,0.75,1,"ONE-MONTH SPIKE (trend 0,1.00,0.01,0…) -> real baseline ~10-30",/dmc-marrakech,#20 via /tag/morocco-dmc (noindex page)
+morocco dmc,uk,30,0,4.33,0.58,,,/dmc-marrakech,no data
+morocco destination management company,us,260,0,,,,(from resource_organic),/destination-management-company,#44
+destination management company marrakech,us,0,0,0,0.33,,,/dmc-marrakech (semantic),
+destination management company morocco,us,0,0,10.05,0.39,,,/destination-management-company (semantic),
+incoming tour operator morocco,us,0,0,0,0,,,semantic only,
+corporate events marrakech,us,0,0,0,0,,,semantic only,
+morocco incoming travel agency / morocco receptive agency / morocco mice agency / morocco event agency / incentive trips morocco,us,no data,,,,,,semantic only,
+private morocco tours,us,260,31,8.62,0.18,0,,/,not in top 100
+private morocco tours,uk,90,0,2.52,0.68,,,/,
+luxury morocco tours,us,320,26,6.51,0.37,0,,gap (no luxury hub),not in top 100
+luxury morocco tours,uk,110,22,2.49,0.72,0,,gap,
+morocco luxury travel,us,110,18,11.80,0.18,0,,gap,
+morocco tailor made tours,us,20,25,0,0,1,,/ (copy),
+morocco custom tours,us,50,26,18.23,0.80,"2,3",,/ (copy),
+morocco desert tours,us,390,31,1.82,0.35,0,,/ (secondary) + Sahara products,not in top 100
+morocco desert tours,uk,390,27,1.32,0.39,0,,,
+marrakech desert tour,us,260,23,1.94,0.45,0,,Sahara tour from Marrakech product,
+sahara desert tour morocco,us,90,27,1.88,0.59,1,,Sahara products,
+marrakech private tours,us,110,23,2.69,0.82,0,,/tours/type/one-day,
+morocco travel packages,us,590,28,3.44,0.47,1,was 1900 in Sep map,/tours,not in top 100
+morocco tour packages,us,590,27,3.63,0.61,1,was 720,/tours,
+morocco tour operator,us,40,36,7.73,0.27,0,,/about,
+morocco tours,us,2900,38,4.05,0.37,"1,0",,/,not in top 100
+morocco tours,uk,1900,25,2.12,0.63,1,,/,
+morocco private tours,us,480,38,9.23,0.36,0,,/,
+morocco private tours,uk,110,28,2.05,0.53,0,,/,
+private tours morocco,us,90,29,9.23,0.36,0,,/,
+best morocco tour companies,us,260,33,4.68,0.61,0,,/about (secondary),
+morocco tour companies,us,110,20,6.48,0.35,0,,/about (secondary),
+morocco tours from marrakech,us,20,0,3.97,0.23,,,/tours,
+morocco travel agency,us,140,13,9.71,0.26,0,was 170/28; rising trend,/about,not in top 100
+morocco travel agency,uk,90,45,3.69,0.44,0,,/about,
+dmc maroc,fr,20,0,1.01,0.33,,,/fr/dmc-marrakech,
+agence réceptive maroc,fr,0,0,1.05,0.63,,,/fr/dmc-marrakech (semantic),
+agence réceptive marrakech,fr,0,0,0,0,,,/fr/dmc-marrakech (semantic),
+agence événementielle marrakech,fr,30,0,0,0.79,,rising,/fr/dmc-marrakech,
+séminaire marrakech,fr,210,14,7.60,0.64,0,,/fr/dmc-marrakech,
+séminaire maroc,fr,90,4,30.77,0.57,0,,/fr/dmc-marrakech,
+organisation séminaire marrakech,fr,0,0,0,0.86,,,/fr/dmc-marrakech (semantic),
+incentive maroc,fr,20,0,0,0.43,,,/fr/dmc-marrakech,
+team building marrakech,fr,110,14,4.41,0.29,0,,/team-building-marrakech (EN page; FR gap),
+team building marrakech,us,40,0,,,,,/team-building-marrakech,#18
+circuit privé maroc,fr,40,0,0.90,0.64,,,no FR B2C pages,
+circuit maroc sur mesure,fr,20,0,1.38,0.95,,,no FR B2C pages,
+agence de voyage maroc,fr,390,36,1.16,0.53,0,,no FR B2C pages,
+agence de voyage marrakech,fr,140,27,1.01,0.52,0,,no FR B2C pages,
+voyage maroc sur mesure,fr,170,31,1.33,0.63,1,,no FR B2C pages,

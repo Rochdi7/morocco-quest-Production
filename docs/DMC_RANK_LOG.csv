@@ -1,0 +1,11 @@
+date,baseline,method,market,query,mq_en_dmc_marrakech,mq_fr_dmc_marrakech,mq_other_url,local_morocco_tours,map_pack_shown,mq_in_map_pack,ai_overview_shown,mq_in_ai_overview,notes
+2026-11-24,history,Google live x3 (gl=ma hl=en),MA-en,dmc marrakech,15 / 18 / 15,n/a (FR page not live),,not recorded,yes,no,yes,no,docs/_archive/2026-11 report 01
+2026-11-25,history,Google live x3 (gl=ma hl=en),MA-en,dmc marrakech,14 / 14 / 14,n/a,,not recorded,yes,no,yes,no,old page still indexed
+2026-12-01,history,Google live x2 (gl=ma hl=en),MA-en,dmc marrakech,>20 / >20,not recorded,,not recorded,,,,,whole SERP reshuffled after rebuild
+2026-12-10,B1,Semrush resource_organic,US,dmc marrakech,>100,>100,,>100,,,,,Semrush US: MQ ranks for 11 keywords total; none for dmc marrakech
+2026-12-10,B1,Semrush resource_organic,US,morocco dmc,>100,>100,20 (/tag/morocco-dmc; last seen 2026-11-06),>100,,,,,tag page is noindex since 2026-09-29 (T-41)
+2026-12-10,B1,Semrush resource_organic,UK,dmc marrakech,>100,>100,,>100,,,,,no MQ rankings at all in Semrush UK; LMT has no dmc keywords
+2026-12-10,B1,Semrush resource_organic,FR,dmc marrakech,>100,>100,,>100,,,,,no MQ rankings at all in Semrush FR; LMT has no dmc keywords
+2026-12-10,B1,Google live (Playwright),MA-en / FR-fr,dmc marrakech,not measured,not measured,,not measured,,,,,CAPTCHA on all queries; no bypass; method retired
+2026-12-17,B2,,US / UK / FR,dmc marrakech,,,,,,,,,
+2026-12-24,B3,,US / UK / FR,dmc marrakech,,,,,,,,,

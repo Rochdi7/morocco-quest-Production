@@ -9,6 +9,7 @@ Full original reports and raw evidence are kept in [`_archive/`](_archive/), sor
 |---|---|
 | [OPEN_TASKS.md](OPEN_TASKS.md) | Everything still to do, with status (checked live 2026-12-01) |
 | [KEYWORD_MAP.md](KEYWORD_MAP.md) | Current keyword per page (one primary keyword per page) |
+| [DMC_RANK_LOG.csv](DMC_RANK_LOG.csv) | "dmc marrakech" positions over time (procedure: `skills/dmc-rank-tracking.md`) |
 
 ## Months
 
@@ -20,6 +21,7 @@ Full original reports and raw evidence are kept in [`_archive/`](_archive/), sor
 | [2026-09](2026-09/SUMMARY.md) | Full audit (59/100), fixes deployed, keyword map, leads | — |
 | [2026-10](2026-10/SUMMARY.md) | Audit (66/100), internal linking / crawl fixes | [CLIENT_REPORT_OCTOBER_2026.docx](2026-10/CLIENT_REPORT_OCTOBER_2026.docx) |
 | [2026-11](2026-11/SUMMARY.md) | "dmc marrakech" study, DMC page rebuild EN + FR, benchmarks | [CLIENT_REPORT_NOVEMBER_2026.pdf](2026-11/CLIENT_REPORT_NOVEMBER_2026.pdf) + 2 benchmarks |
+| [2026-12](2026-12/SUMMARY.md) | DMC page-1 roadmap, keyword audit (Semrush), GSC diagnosis | — |
 
 ## Rules for new work
 
