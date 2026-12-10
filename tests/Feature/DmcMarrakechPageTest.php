@@ -74,4 +74,18 @@ class DmcMarrakechPageTest extends TestCase
         $xml = $this->get('/sitemap.xml')->assertOk()->getContent();
         $this->assertStringContainsString('/fr/dmc-marrakech</loc>', $xml);
     }
+
+    public function test_dmc_pages_have_a_real_lastmod_in_the_sitemap(): void
+    {
+        $xml = simplexml_load_string($this->get('/sitemap.xml')->assertOk()->getContent());
+        $found = 0;
+        foreach ($xml->url as $url) {
+            if (preg_match('#/(fr/)?dmc-marrakech$#', (string) $url->loc)) {
+                $found++;
+                $this->assertNotEmpty((string) $url->lastmod, (string) $url->loc . ' needs a lastmod');
+                $this->assertLessThanOrEqual(time(), strtotime((string) $url->lastmod));
+            }
+        }
+        $this->assertSame(2, $found);
+    }
 }

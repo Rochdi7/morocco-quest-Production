@@ -28,8 +28,8 @@ class SitemapController extends Controller
             ['loc' => route('tours.index'),                 'lastmod' => $toursMod, 'changefreq' => 'daily',   'priority' => '0.9'],
             ['loc' => route('experiences.index'),           'lastmod' => $activityMod, 'changefreq' => 'weekly',  'priority' => '0.8'],
             ['loc' => route('destinations.index'),          'lastmod' => $now, 'changefreq' => 'monthly', 'priority' => '0.8'],
-            ['loc' => route('dmc.marrakech'),                     'lastmod' => $now, 'changefreq' => 'monthly', 'priority' => '0.9'],
-            ['loc' => route('dmc.marrakech.fr'),                  'lastmod' => $now, 'changefreq' => 'monthly', 'priority' => '0.8'],
+            ['loc' => route('dmc.marrakech'),                     'lastmod' => $this->fileUpdate('content/dmc-marrakech/en.php', 'views/dmc-marrakech.blade.php'), 'changefreq' => 'monthly', 'priority' => '0.9'],
+            ['loc' => route('dmc.marrakech.fr'),                  'lastmod' => $this->fileUpdate('content/dmc-marrakech/fr.php', 'views/dmc-marrakech.blade.php'), 'changefreq' => 'monthly', 'priority' => '0.8'],
             ['loc' => route('destination-management.company'),   'lastmod' => $now, 'changefreq' => 'monthly', 'priority' => '0.9'],
             ['loc' => route('meetings-conventions.management'),  'lastmod' => $now, 'changefreq' => 'monthly', 'priority' => '0.85'],
             ['loc' => route('congress-organization.morocco'),    'lastmod' => $now, 'changefreq' => 'monthly', 'priority' => '0.85'],
@@ -189,6 +189,21 @@ class SitemapController extends Controller
         }
 
         return $latest ? Carbon::parse($latest)->toAtomString() : null;
+    }
+
+    /**
+     * Newest modification time of file-based page copy (paths relative to
+     * resources/), as an Atom date, or null. Git only rewrites files whose
+     * content changed, so on the server this tracks real copy edits.
+     */
+    private function fileUpdate(string ...$paths): ?string
+    {
+        $times = array_filter(array_map(
+            fn (string $p) => @filemtime(resource_path($p)) ?: null,
+            $paths
+        ));
+
+        return $times ? Carbon::createFromTimestamp(max($times))->toAtomString() : null;
     }
 
     private function canonicalUrl(string $url): string
