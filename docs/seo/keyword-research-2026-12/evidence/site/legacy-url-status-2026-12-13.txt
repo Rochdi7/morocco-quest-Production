@@ -1,0 +1,52 @@
+420 https://morocco-quest.com/tours/place/essaouira 301 https://morocco-quest.com/destinations/essaouira
+276 https://morocco-quest.com/tours/place/marrakech 301 https://morocco-quest.com/destinations/marrakech
+252 https://morocco-quest.com/activities/a-day-in-blue-chefchaouen-day-trip-from-fez 404 
+244 https://morocco-quest.com/tours/5-day-marrakech-sahara-desert-tour 404 
+242 https://morocco-quest.com/activities/casablanca-city-tour-half-day-highlights 404 
+241 https://morocco-quest.com/activity-categories 301 https://morocco-quest.com/experiences
+206 https://morocco-quest.com/tours/type/City%20Tours 200 
+157 https://morocco-quest.com/activities/tangier-in-a-day-high-speed-escape-from-rabat 404 
+145 https://morocco-quest.com/category/total-solar-eclipse-2027 200 
+138 https://morocco-quest.com/activities/day-trip-to-essaouira-from-marrakech 404 
+133 https://morocco-quest.com/tours/type/Day%20Trips 200 
+127 https://morocco-quest.com/tours/place/rabat 301 https://morocco-quest.com/destinations/rabat
+119 https://morocco-quest.com/tours/5-day-marrakech-essaouira-private-tour 404 
+77 https://morocco-quest.com/activities 200 
+67 https://morocco-quest.com/tours/type/one-day 200 
+63 https://morocco-quest.com/tours/place/tangier 301 https://morocco-quest.com/destinations/tangier
+55 https://morocco-quest.com/category/corporate-events 200 
+52 https://morocco-quest.com/category/music 200 
+50 https://morocco-quest.com/category/smart-travel 200 
+49 https://morocco-quest.com/tours/5-day-marrakech-city-break 404 
+48 https://morocco-quest.com/category/incentive-trips 200 
+48 https://morocco-quest.com/category/desert-tours 200 
+46 https://morocco-quest.com/tours/type/one-day?page=2 200 
+36 https://morocco-quest.com/activities/tangier-city-tour-where-continents-meet-and-cultures-blend 404 
+31 https://morocco-quest.com/activities/half-day-agadir-city-tour-coastal-culture-panoramic-views 404 
+29 https://morocco-quest.com/category/essaouira 200 
+26 https://morocco-quest.com/activities/a-taste-of-prestige-day-trip-to-chateau-roslane-from-fez 404 
+25 https://morocco-quest.com/category/cultural-journeys 200 
+24 https://morocco-quest.com/category/events-festivals 200 
+24 https://morocco-quest.com/category/event-planning 200 
+23 https://morocco-quest.com/category/experiential-travel 200 
+22 https://morocco-quest.com/category/space-events 200 
+20 https://morocco-quest.com/destinations/agadir 200 
+20 https://morocco-quest.com/category/mice-travel 200 
+16 https://morocco-quest.com/category/museums 200 
+11 https://morocco-quest.com/category/local-expert-tips 200 
+11 https://morocco-quest.com/activities/moroccan-wellness-ritual-1hour-hammam-1hour-massage 404 
+10 https://morocco-quest.com/tours/place/fez 301 https://morocco-quest.com/destinations/fez
+9 https://morocco-quest.com/category/travel-avice 200 
+7 https://morocco-quest.com/category/culture 200 
+6 https://morocco-quest.com/tours/5-day-rabat-city-break-rich-history-local-flavors 404 
+6 https://morocco-quest.com/category/travel-destinations 200 
+6 https://morocco-quest.com/category/luxury-travel 200 
+5 https://morocco-quest.com/tours/5-day-tangier-city-break-art-culture-coastal-charms 404 
+5 https://morocco-quest.com/tours/place/chefchaouen 301 https://morocco-quest.com/destinations/chefchaouen
+2 https://morocco-quest.com/category/travel-tips 200 
+2 https://morocco-quest.com/category/marrakech-agafay 200 
+2 https://morocco-quest.com/category/marrakech 200 
+2 https://morocco-quest.com/category/bucket-list-experiences 200 
+1 https://morocco-quest.com/tours/place/casablanca 301 https://morocco-quest.com/destinations/casablanca
+1 https://morocco-quest.com/category/seasonal-travel 200 
+1 https://morocco-quest.com/category/incentive-travel 200 
