@@ -110,6 +110,10 @@
                 @endforeach
             </div>
             {{ $tours->links() }}
+
+            @if (($type ?? null) === 'Multi-Day Tours')
+                @include('partials.tour-compare-table', ['tours' => $tours])
+            @endif
         @endif
 
         <!-- Activities Section -->

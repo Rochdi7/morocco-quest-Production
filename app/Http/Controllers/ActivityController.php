@@ -88,7 +88,7 @@ class ActivityController extends Controller
             ],
             'day-trips' => [
                 'Day Trips from Marrakech, Fes & Rabat | Morocco Quest',
-                'Private day trips from Marrakech, Fes and Rabat: Essaouira, the Atlas Mountains, Chefchaouen, Volubilis and more, with a local driver-guide.',
+                'Private day trips and excursions from Marrakech, Fes and Rabat: Essaouira, the Atlas Mountains, Chefchaouen, Volubilis, with a local driver-guide.',
             ],
             'food-culinary-tours' => [
                 'Food Tours & Cooking Classes in Morocco | Morocco Quest',

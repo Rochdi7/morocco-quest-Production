@@ -37,21 +37,12 @@
                     <div class="col-12">
                         <div class="breadcrumb-content">
                             <h1 class="breadcrumb-title">{{ $h1 ?? 'Private Morocco Tour Activities' }}</h1>
+                            {{-- SEO pass 2026-12-13: the per-category description replaces the generic
+                                 "Discover private tours morocco…" line, and the hidden (visually-hidden)
+                                 desert-camp caption + paragraph were removed — hidden text describing
+                                 camel rides on every category page, whatever the category. --}}
                             <p class="breadcrumb-subtitle" style="color: white;">
-                                Discover private tours morocco and exclusive experiences.
-                            </p>
-
-                            <figcaption class="image-caption visually-hidden">
-                                Sunset view over a luxury desert camp in Morocco, capturing the elegance of Berber tents
-                                under the vast sky.
-                            </figcaption>
-
-                            <p class="visually-hidden">
-                                This breathtaking image showcases the serenity of a luxury desert camp in Morocco. Visitors
-                                can enjoy
-                                traditional Berber hospitality, camel rides, and evening fires under the stars. An escape
-                                into the heart
-                                of Moroccan desert life with comfort and authenticity.
+                                {{ $description ?? 'Private tours and experiences in Morocco with local guides.' }}
                             </p>
                         </div>
                     </div>
@@ -131,6 +122,26 @@
                             {{ $activities->links() }}
                         </div>
                     </div>
+
+                    @php
+                        $__compare = [
+                            'city-tours' => [
+                                'Compare our private city tours in Morocco',
+                                'Guided city tours in Marrakech, Fes, Rabat, Casablanca, Tangier, Chefchaouen and Agadir, listed by the city where each tour starts.',
+                            ],
+                            'day-trips' => [
+                                'Day trips and excursions by departure city',
+                                'Day trips and excursions from Marrakech, Fes and Rabat, grouped by the city you leave from.',
+                            ],
+                        ][$category->slug] ?? null;
+                    @endphp
+                    @if ($__compare)
+                        @include('partials.activity-compare-table', [
+                            'activities' => $activities,
+                            'heading' => $__compare[0],
+                            'intro' => $__compare[1],
+                        ])
+                    @endif
                 @else
                     <div class="row">
                         <div class="col-12 text-center">
