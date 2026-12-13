@@ -1,13 +1,13 @@
 # Open tasks
 
-**Last checked:** 2026-12-10 (live site + repo + Semrush). Plan and milestones: `_archive/2026-12/dmc-first-page-and-keyword-audit-2026-12-10.md`. Replaces the task lists in the archived reports (main source: `_archive/2026-11/dmc-marrakech-benchmarking/24-master-review-and-agent-tasks.md`, task numbers T-xx below).
+**Last checked:** 2026-12-13 (live crawl + GSC + Semrush; release prepared in `seo/autonomous-implementation-2026-12/`). Plan and milestones: `_archive/2026-12/dmc-first-page-and-keyword-audit-2026-12-10.md`. Replaces the task lists in the archived reports (main source: `_archive/2026-11/dmc-marrakech-benchmarking/24-master-review-and-agent-tasks.md`, task numbers T-xx below).
 Update this file when a task changes; don't start a new list.
 
 ## 1. Code — CodeSommet (no owner input needed)
 | # | Task | Status on 1 Dec |
 |---|---|---|
-| T-25 | Fix wrong image alt: `/destination-management-company` shows a boardroom described as "Marrakech medina street" (`destination-management-company.blade.php:140`) | Not done |
-| T-27 | Delete unused `resources/views/partials/dmc-guide.blade.php` | Not done |
+| T-25 | Fix wrong image alt: `/destination-management-company` shows a boardroom described as "Marrakech medina street" (`destination-management-company.blade.php:140`) | **Fixed 13 Dec** (`37849b8`, not deployed) |
+| T-27 | Delete unused `resources/views/partials/dmc-guide.blade.php` | **Done 13 Dec** (`37849b8`) |
 | — | Category URLs with spaces (`/tours/type/Art%20Tours`, Classical, Garden) → slugs + 301 + sitemap | Not done (3 in sitemap) |
 | — | Remove demo products from `TourSeeder.php` / `ActivitySeeder.php` (they 404 live) | Not done |
 | T-38 | French header / footer on `/fr/dmc-marrakech` (optional) | Not done |
@@ -30,7 +30,7 @@ Update this file when a task changes; don't start a new list.
 | T-20 / T-26 | Original event photos; confirm licences of 21 reused images | Waiting |
 | T-21 / T-22 | Attributable testimonials; memberships (`memberOf`) | Waiting |
 | T-23 | Confirm FAQ wording (payment terms, non-solicitation) and guides' consent | Waiting |
-| T-24 | Decide on unproven claims, then clean up: "licensed local agency" (home), awards block (/about), anonymous testimonials on 7 DMC pages | Waiting for decision |
+| T-24 | Decide on unproven claims, then clean up: "licensed local agency" (home), awards block (/about), anonymous testimonials on 7 DMC pages | Waiting for decision — top owner question, `seo/autonomous-implementation-2026-12/REMAINING_BLOCKERS.md` B-1 |
 
 ## 3. Product and price decisions (from the November benchmarks)
 | Decision | Status |
