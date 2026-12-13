@@ -27,16 +27,7 @@
                             Search for the best tours, activities, and experiences across Morocco.
                         </p>
 
-                        <figcaption class="image-caption visually-hidden">
-                            Discover the best tours, activities, and adventures across Morocco, from desert safaris to city
-                            explorations.
-                        </figcaption>
 
-                        <p class="visually-hidden">
-                            Explore the finest tours, activities, and adventure experiences across Morocco. From
-                            breathtaking desert safaris to vibrant city tours and luxurious getaways, find your perfect
-                            Moroccan adventure.
-                        </p>
                     </div>
                 </div>
             </div>

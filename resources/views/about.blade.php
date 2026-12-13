@@ -103,15 +103,6 @@
                         <p class="breadcrumb-subtitle" style="color: white;">
                             Discover authentic Moroccan experiences with us.
                         </p>
-                        <figcaption class="image-caption visually-hidden">
-                            Panoramic view of Chefchaouen, Morocco’s iconic Blue City, bathed in warm morning sunlight.
-                        </figcaption>
-                        <p class="visually-hidden">
-                            This stunning panoramic image captures Chefchaouen, Morocco's legendary Blue City, nestled in
-                            the Rif Mountains. Bathed in golden sunrise light, the city's distinct blue architecture and
-                            natural beauty make it a symbol of serenity, tradition, and cultural richness—perfectly
-                            representing Morocco Quest’s spirit of Moroccan authenticity and warmth.
-                        </p>
                     </div>
                 </div>
             </div>
@@ -207,11 +198,6 @@
                         <img src="{{ asset('assets/img/desert-luxury-camp-morocco-sunset-traditional-tents.webp') }}"
                             alt="Luxury desert camp in Morocco at sunset with traditional Berber tents, red carpets, and seating areas on golden sand"
                             class="w-100" loading="lazy" width="800" height="600">
-                        <figcaption class="visually-hidden">
-                            Enjoy the serene beauty of a luxury desert camp in Morocco. Witness the magical sunset over
-                            traditional Berber tents surrounded by red carpets and cozy seating, offering a unique and
-                            unforgettable Sahara experience.
-                        </figcaption>
                     </div>
                 </div>
             </div>

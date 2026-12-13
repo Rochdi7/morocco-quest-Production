@@ -151,7 +151,6 @@
                          alt="Simultaneous interpreting booth and headset console at a Morocco Quest conference in Marrakech"
                          title="Conference interpreting booth — Morocco Quest delegate logistics in Marrakech"
                          class="w-100" style="border-radius:12px;object-fit:cover;max-height:380px;" loading="lazy" />
-                    <figcaption class="visually-hidden">Interpretation and delegate-facing tech tested before doors open, alongside rooming lists and transfer scheduling.</figcaption>
                 </figure>
             </div>
             <div class="col-lg-6">

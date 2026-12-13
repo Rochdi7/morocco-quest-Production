@@ -68,13 +68,6 @@
                                 Learn how we protect your privacy and manage your personal information.
                             </figcaption>
 
-                            <p class="visually-hidden">
-                                At Morocco Quest, your privacy is our priority. We are committed to protecting your personal
-                                information while delivering a seamless travel experience. This policy explains how we
-                                collect, use, and safeguard your data during bookings and excursions. Your details are
-                                securely stored and never shared without consent, except when legally required. If you have
-                                any questions about our privacy practices, feel free to contact us at any time.
-                            </p>
                         </div>
                     </div>
                 </div>

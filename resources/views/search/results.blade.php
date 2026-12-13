@@ -30,16 +30,7 @@
                             Experience breathtaking views of the Moroccan desert at sunrise with our hot air balloon tours.
                         </p>
 
-                        <figcaption class="image-caption visually-hidden">
-                            Hot air balloons floating over the Moroccan desert with off-road vehicles parked below at
-                            sunrise, offering a unique adventure experience.
 
-                        </figcaption>
-
-                        <p class="visually-hidden">
-                            Enjoy a magical hot air balloon ride over the beautiful Moroccan desert at sunrise, capturing
-                            breathtaking views and unique memories.
-                        </p>
                     </div>
                 </div>
             </div>

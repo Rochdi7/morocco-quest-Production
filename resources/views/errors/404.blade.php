@@ -36,13 +36,7 @@
                             Oops! The page you are looking for doesn’t exist. Let's get you back on track.
                         </p>
 
-                        <figcaption class="image-caption visually-hidden">
-                            High-resolution black and white photo of the Grand Theatre of Rabat, Morocco. Featuring bold futuristic architecture, this iconic landmark enhances your 404 error page with elegance and modern Moroccan design.
-                        </figcaption>
 
-                        <p class="visually-hidden">
-                            This stunning image captures the Grand Theatre of Rabat, a symbol of modern Moroccan architecture and cultural significance. Even when lost, beauty and elegance remain constant.
-                        </p>
                     </div>
                 </div>
             </div>

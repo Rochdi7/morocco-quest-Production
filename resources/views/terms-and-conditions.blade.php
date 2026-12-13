@@ -53,11 +53,6 @@
                                 Morocco Quest is safe, secure, and transparent.
                             </figcaption>
 
-                            <p class="visually-hidden">
-                                Discover the authentic desert experience in the heart of the Moroccan Sahara.
-                                This luxury desert camp offers spacious tents, traditional Moroccan hospitality,
-                                and breathtaking views of the sand dunes. Perfect for a unique travel adventure in Morocco.
-                            </p>
                         </div>
                     </div>
                 </div>

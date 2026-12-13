@@ -92,7 +92,7 @@ class ActivityController extends Controller
             ],
             'food-culinary-tours' => [
                 'Food Tours & Cooking Classes in Morocco | Morocco Quest',
-                'Moroccan cooking classes and food tours in Marrakech, Fes and Rabat: cook a tagine, taste street food and explore the medina with a local guide.',
+                'Morocco food tours, culinary tours and cooking classes in Marrakech, Fes and Rabat: cook a tagine and taste street food with a local guide.',
             ],
             'local-experiences' => [
                 'Local & Berber Experiences in Morocco | Morocco Quest',

@@ -42,16 +42,7 @@
                                 Explore exclusive morocco travel experiences with small group tours morocco.
                             </p>
 
-                            <figcaption class="image-caption visually-hidden">
-                                A joyful moment as a guest joins a belly dancer during a traditional Moroccan evening
-                                show.
-                            </figcaption>
 
-                            <p class="visually-hidden">
-                                Discover Moroccan nightlife through cultural performances. Guests are invited to
-                                participate in lively belly dance shows,
-                                a vibrant celebration of music, rhythm, and local tradition.
-                            </p>
                         </div>
                     </div>
                 </div>

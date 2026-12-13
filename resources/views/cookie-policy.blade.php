@@ -45,11 +45,6 @@
                                 Learn how we use cookies to improve your experience and ensure better services.
                             </figcaption>
 
-                            <p class="visually-hidden">
-                                This image represents a traditional Moroccan dinner event in a beautifully decorated outdoor
-                                setting with lanterns and cultural ambiance. Our Cookie Policy explains how we use cookies
-                                to improve your navigation experience and ensure better service delivery.
-                            </p>
                         </div>
                     </div>
                 </div>

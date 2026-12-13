@@ -68,11 +68,6 @@
                             We’re here to help you craft your perfect Moroccan journey — reach out anytime.
                         </figcaption>
 
-                        <p class="visually-hidden">
-                            Reach out to our Morocco travel experts for personalized service and authentic cultural
-                            experiences. Whether you’re planning a trip or need assistance, we’re here to guide you every
-                            step of the way.
-                        </p>
                     </div>
                 </div>
             </div>

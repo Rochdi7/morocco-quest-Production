@@ -8,6 +8,29 @@
 
 @section('keywords', $keywords ?? 'morocco tours, morocco tour package, private morocco tours, morocco guided tours, sahara desert tours morocco, morocco multi day tours, morocco day tours, small group tours morocco')
 
+{{-- Breadcrumb + ItemList, like the other listing hubs (the type pages had
+     only the site-wide WebSite/TravelAgency markup; crawl 2026-12-13). --}}
+@push('jsonld')
+<script type="application/ld+json">
+{!! json_encode([
+    '@context' => 'https://schema.org',
+    '@type' => 'BreadcrumbList',
+    'itemListElement' => [
+        ['@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => url('/')],
+        ['@type' => 'ListItem', 'position' => 2, 'name' => 'Morocco Tours', 'item' => route('tours.index')],
+        ['@type' => 'ListItem', 'position' => 3, 'name' => $h1 ?? ($type ?? 'Tours'), 'item' => url()->current()],
+    ],
+], JSON_UNESCAPED_SLASHES|JSON_UNESCAPED_UNICODE) !!}
+</script>
+@if (isset($tours) && $tours instanceof \Illuminate\Contracts\Pagination\Paginator)
+@include('partials.schema-itemlist', [
+    'listName' => $h1 ?? ($type ?? 'Morocco Tours'),
+    'listItems' => collect($tours->items())->map(fn ($t) => ['name' => $t->title, 'url' => $t->slug ? route('tours.show', $t->slug) : null]),
+    'listOffset' => ($tours->currentPage() - 1) * $tours->perPage(),
+])
+@endif
+@endpush
+
     @push('styles')
         <style>
             .swiper-button-next,

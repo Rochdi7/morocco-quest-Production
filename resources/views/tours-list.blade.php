@@ -77,17 +77,7 @@
                                 Explore small group tours morocco and exclusive travel experiences.
                             </p>
 
-                            <figcaption class="image-caption visually-hidden">
-                                A serene Moroccan courtyard with traditional arches and an orange tree in bloom, reflecting
-                                the charm of cultural tour experiences.
-                            </figcaption>
 
-                            <p class="visually-hidden">
-                                Step into Morocco’s rich heritage with a visit to traditional courtyards and palaces.
-                                This image captures the timeless beauty of Moroccan design, where intricate tilework,
-                                archways, and lush orange trees offer a peaceful glimpse into local architecture and
-                                culture.
-                            </p>
                         </div>
                     </div>
                 </div>

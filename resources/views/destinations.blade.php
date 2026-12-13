@@ -43,16 +43,7 @@
                                 Small group tours morocco across the most iconic cities.
                             </p>
 
-                            <figcaption class="image-caption visually-hidden">
-                                A group of tourists approaching the Royal Palace in Rabat during a guided walking tour
-                                on a clear day.
-                            </figcaption>
 
-                            <p class="visually-hidden">
-                                A guided group tour exploring the surroundings of the Royal Palace in Rabat, Morocco.
-                                This iconic landmark is a must-see attraction, known for its elegant architecture,
-                                historical significance, and serene atmosphere.
-                            </p>
                         </div>
                     </div>
                 </div>

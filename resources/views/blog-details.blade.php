@@ -80,18 +80,7 @@
                         @if (!empty($post->subtitle))
                             <p class="breadcrumb-subtitle"style="color: white;">{{ $post->subtitle }}</p>
                         @endif
-                        <figcaption class="image-caption visually-hidden" style="color: white; font-size: medium;">
-                            A Moroccan woman in traditional attire selling fresh vegetables at a local souk, surrounded by
-                            colorful produce and community life. This scene captures the essence of Morocco's vibrant
-                            markets.
-                        </figcaption>
 
-                        <p class="visually-hidden">
-                            Explore the vibrant atmosphere of a traditional Moroccan souk where locals gather to sell and
-                            buy fresh produce.
-                            This authentic moment highlights the cultural richness and community spirit of everyday life in
-                            Morocco, a key part of many Morocco tours and excursions.
-                        </p>
                     </div>
 
                 </div>

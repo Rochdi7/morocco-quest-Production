@@ -129,7 +129,6 @@
                          alt="Custom scenography and stage set built by Morocco Quest for a corporate event in Morocco"
                          title="Event scenography and stage design — Morocco Quest event production"
                          class="w-100" style="border-radius:12px;object-fit:cover;max-height:380px;" loading="lazy" />
-                    <figcaption class="visually-hidden">Set design built to the venue's real rigging points, floor loads and sightlines — not adapted from a template.</figcaption>
                 </figure>
             </div>
             <div class="col-lg-6">

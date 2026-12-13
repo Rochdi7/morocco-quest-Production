@@ -97,13 +97,6 @@
                         </figcaption>
 
 
-                        {{-- Hidden paragraph - kept as is --}}
-                        <p class="visually-hidden"> {{-- Class untouched --}}
-                            Discover the beauty of traditional Moroccan hospitality in Imlil. This stunning terrace
-                            offers panoramic views of the
-                            High Atlas Mountains, perfect for cultural activities like tea ceremonies, cooking classes,
-                            and local crafts.
-                        </p>
                     </div>
                 </div>
             </div>

@@ -58,11 +58,6 @@
                             Quick answers to common queries about your Moroccan adventure.
                         </p>
 
-                        <p class="visually-hidden">
-                            A knowledgeable Moroccan guide engages travelers with cultural insights during a guided tour of
-                            Dar El Bacha in Marrakech. Known for its stunning architecture and rich history, Dar El Bacha is
-                            a must-visit landmark for those exploring Morocco’s imperial heritage.
-                        </p>
                     </div>
                 </div>
             </div>
@@ -127,8 +122,10 @@
                                         markets (souks). Traveling with a reputable guide or group like Morocco Quest can
                                         enhance safety and local insights. Dressing modestly is often appreciated in more
                                         traditional areas.</p>
-                                    <p>If you have further questions, please <a href="/contact"
-                                            style="color: #bb5e2a;">contact us</a>.</p>
+                                    <p>For more detail, read our
+                                        <a href="{{ route('blog.show', 'is-morocco-safe-for-american-travelers-in-2026') }}"
+                                            style="color: #bb5e2a;">Morocco safety guide</a>. If you have further questions, please
+                                        <a href="/contact" style="color: #bb5e2a;">contact us</a>.</p>
                                 </div>
                             </div>
                         </div>

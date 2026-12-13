@@ -146,7 +146,6 @@
                          alt="Sponsor and exhibitor booths on the congress floor managed by Morocco Quest in Morocco"
                          title="Sponsor and exhibitor booths — Morocco Quest PCO congress management"
                          class="w-100" style="border-radius:12px;object-fit:cover;max-height:380px;" loading="lazy" />
-                    <figcaption class="visually-hidden">Exhibition floor with booth space allocated against signed sponsor tiers, with fulfilment tracked through to on-site delivery.</figcaption>
                 </figure>
             </div>
             <div class="col-lg-6">

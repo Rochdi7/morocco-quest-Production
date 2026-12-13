@@ -49,10 +49,6 @@
                             Discover inspiring stories, travel tips, and hidden gems of Morocco.
                         </p>
 
-                        <figcaption class="image-caption visually-hidden">
-                            A vibrant blue house in Chefchaouen, Morocco, showcasing the town’s unique architecture and
-                            colorful charm.
-                        </figcaption>
                     </div>
                 </div>
             </div>
@@ -201,6 +197,15 @@
                             </div>
                         @endforelse
                     </div>
+
+                    {{-- Pagination. Without it, posts beyond page 1 had no internal
+                         link from /blog and were reachable only via the sitemap
+                         (crawl 2026-12-13). Search keeps its query string. --}}
+                    @if ($posts instanceof \Illuminate\Contracts\Pagination\Paginator && $posts->hasPages())
+                        <div class="d-flex justify-content-center mt-5">
+                            {{ $posts->withQueryString()->links('pagination::bootstrap-5') }}
+                        </div>
+                    @endif
 
 
                 </div>
