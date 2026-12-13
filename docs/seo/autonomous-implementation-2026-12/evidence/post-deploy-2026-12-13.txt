@@ -1,0 +1,45 @@
+PASS 301 /activities/a-day-in-blue-chefchaouen-day-trip-from-fez -> https://morocco-quest.com/activities/chefchaouen-blue-city-day-trip-from-fez-private-luxury-experience
+PASS target 200 /activities/chefchaouen-blue-city-day-trip-from-fez-private-luxury-experience (200)
+PASS 301 /tours/5-day-marrakech-sahara-desert-tour -> https://morocco-quest.com/tours/5-day-marrakech-sahara-luxury-desert-discovery-adventure-tour
+PASS target 200 /tours/5-day-marrakech-sahara-luxury-desert-discovery-adventure-tour (200)
+PASS 301 /activities/casablanca-city-tour-half-day-highlights -> https://morocco-quest.com/activities/casablanca-half-day-city-tour-private-cultural-coastal-experience
+PASS target 200 /activities/casablanca-half-day-city-tour-private-cultural-coastal-experience (200)
+PASS 301 /activities/tangier-in-a-day-high-speed-escape-from-rabat -> https://morocco-quest.com/activities/tangier-day-trip-from-rabat-high-speed-luxury-experience-by-al-boraq
+PASS target 200 /activities/tangier-day-trip-from-rabat-high-speed-luxury-experience-by-al-boraq (200)
+PASS 301 /activities/day-trip-to-essaouira-from-marrakech -> https://morocco-quest.com/activities/essaouira-day-trip-from-marrakech-private-atlantic-coast-experience
+PASS target 200 /activities/essaouira-day-trip-from-marrakech-private-atlantic-coast-experience (200)
+PASS 301 /tours/5-day-marrakech-essaouira-private-tour -> https://morocco-quest.com/tours/5-day-marrakech-essaouira-luxury-duo-private-morocco-tour
+PASS target 200 /tours/5-day-marrakech-essaouira-luxury-duo-private-morocco-tour (200)
+PASS 301 /tours/5-day-marrakech-city-break -> https://morocco-quest.com/tours/5-day-marrakech-luxury-city-break-gardens-culture-relaxation
+PASS target 200 /tours/5-day-marrakech-luxury-city-break-gardens-culture-relaxation (200)
+PASS 301 /activities/tangier-city-tour-where-continents-meet-and-cultures-blend -> https://morocco-quest.com/activities/tangier-full-day-city-tour-private-cultural-journey-at-the-gateway-of-africa
+PASS target 200 /activities/tangier-full-day-city-tour-private-cultural-journey-at-the-gateway-of-africa (200)
+PASS 301 /activities/half-day-agadir-city-tour-coastal-culture-panoramic-views -> https://morocco-quest.com/activities/agadir-half-day-city-tour-private-coastal-cultural-experience
+PASS target 200 /activities/agadir-half-day-city-tour-private-coastal-cultural-experience (200)
+PASS 301 /activities/a-taste-of-prestige-day-trip-to-chateau-roslane-from-fez -> https://morocco-quest.com/activities/chateau-roslane-day-trip-from-fez-private-prestige-wine-experience
+PASS target 200 /activities/chateau-roslane-day-trip-from-fez-private-prestige-wine-experience (200)
+PASS 301 /activities/moroccan-wellness-ritual-1hour-hammam-1hour-massage -> https://morocco-quest.com/activities/moroccan-wellness-ritual-private-hammam-massage-experience-in-marrakech
+PASS target 200 /activities/moroccan-wellness-ritual-private-hammam-massage-experience-in-marrakech (200)
+PASS 301 /tours/5-day-rabat-city-break-rich-history-local-flavors -> https://morocco-quest.com/tours/5-day-rabat-luxury-city-break-rich-history-local-flavors
+PASS target 200 /tours/5-day-rabat-luxury-city-break-rich-history-local-flavors (200)
+PASS 301 /tours/5-day-tangier-city-break-art-culture-coastal-charms -> https://morocco-quest.com/tours/5-day-tangier-luxury-city-break-art-culture-coastal-charms
+PASS target 200 /tours/5-day-tangier-luxury-city-break-art-culture-coastal-charms (200)
+PASS no hidden copy /about (200)
+PASS no hidden copy /faq (200)
+PASS no hidden copy /contact (200)
+PASS no hidden copy /destination-management-company (200)
+PASS no hidden copy /experiences (200)
+PASS no hidden copy /tours (200)
+PASS no hidden copy /destinations (200)
+PASS no hidden copy /blog/moroccos-must-see-festivals-and-moussems-in-2025-and-2026 (200)
+PASS /blog links to ?page=2
+PASS festivals post has no MICE block
+PASS multi-day comparison table
+PASS multi-day schema ['WebSite', 'TravelAgency', 'BreadcrumbList', 'ItemList']
+PASS /activities/category/city-tours contains 'Compare our private city tours in Morocc'
+PASS /activities/category/day-trips contains 'Day trips and excursions by departure ci'
+PASS /faq contains 'is-morocco-safe-for-american-travelers-i'
+PASS /destination-management-company contains 'Group Size (Pax) *'
+PASS /dmc-marrakech contains 'DMC Marrakech: Destination Management Co'
+
+0 failed

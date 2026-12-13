@@ -68,6 +68,7 @@ for u in sorted(sitemap):
         depth[u] = 99  # reached only via sitemap until a link is found
         q.append(u)
 rows, links_out, inlinks = {}, {}, defaultdict(set)
+queued = set(q)  # dedupe the queue (a duplicate-filled queue hid page-2 URLs in the first run)
 seen = set()
 while q and len(seen) < MAX:
     u = q.popleft()
@@ -108,7 +109,8 @@ while q and len(seen) < MAX:
             nd = depth.get(u, 99) + 1
             if n not in depth or depth[n] > nd:
                 depth[n] = nd
-            if n not in seen and len(seen) + len(q) < MAX * 2:
+            if n not in seen and n not in queued and len(queued) < MAX:
+                queued.add(n)
                 q.append(n)
     rows[u] = row
     time.sleep(0.6)

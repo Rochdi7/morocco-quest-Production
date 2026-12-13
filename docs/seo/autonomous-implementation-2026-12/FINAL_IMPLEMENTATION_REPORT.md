@@ -51,13 +51,17 @@ Not run: visual check of the tables and pagination in a browser; PageSpeed.
 `17557f1` code · `aff9cd4` research docs · `37849b8` code · docs commit with these reports. Authored as the repo's configured user, no co-author or tool attribution.
 
 ## 10. Push status
-Branch pushed to `origin` (see the final message for the exact state). `main` not changed by me: merging into `main` is the deploy trigger, and you run the deploy.
+`main` fast-forwarded `8dcb620 → 0d29db5` and pushed (13 Dec), after a final full suite run on the branch tip (111 passed). No merge commit, no force-push.
 
 ## 11. Deployment status
-**Not deployed.** This session has no access to the server. Release prepared: RELEASE_CHECKLIST.md (backup, deploy, verification, rollback).
+**Deployed 13 Dec 2026** by the owner on the server (`~/public_html/website_ad320cd7`): `git pull --ff-only` 8dcb620 → 0d29db5, `migrate --force` ran only `2026_12_13_000001_add_legacy_product_slug_redirects` (DONE), `cache:clear`, `view:clear`, `optimize` all OK. Rollback point: `8dcb620`.
+**No database backup was taken**: the mysqldump line was pasted with its `<placeholders>` and failed. The only DB change is 13 inserted rows (`migrate:rollback --step=1` removes them), but a backup should still be taken now (REMAINING_BLOCKERS B-0).
 
-## 12. Live verification
-Not possible before deploy. Baseline captured. After you deploy, `post_deploy_check.py` gives a pass/fail per item; I can run it and the manual checks.
+## 12. Live verification (13 Dec, after deploy)
+- `evidence/post_deploy_check.py` → **43 passed, 0 failed** (`evidence/post-deploy-2026-12-13.txt`): 13 × 301 to the right product, 13 targets 200, no hidden copy on 8 pages, /blog → page 2, festivals post without the MICE block, multi-day table + ItemList/Breadcrumb, city-tours and day-trips tables, FAQ link, B2B form label, DMC H1 unchanged.
+- Full re-crawl (`evidence/post/`): 122 URLs, all 200, 0 broken internal links, all self-canonical (or canonical to page 1), JSON-LD valid. Every sitemap page now within 3 clicks of the homepage; festivals post 2 → 9 internal links. (A first re-crawl showed blog posts as sitemap-only: crawler bug, a duplicate-filled queue; fixed in `tech_crawl.py` and re-run.)
+- Seen in the crawl, not caused by this release: 41 blog category pages are indexable (33+ categories for ~17 posts, thin); duplicate titles `/category/morocco-travel` vs `/category/morocco-travel-1`; `/blog?page=1` linked by the paginator (canonical → /blog, harmless). Category clean-up = merge in Filament + 301 (owner data, see B-13).
+- Still to do by eye: tables and pagination on a phone; one test enquiry from each DMC form (T-07).
 
 ## 13. Remaining owner decisions
 REMAINING_BLOCKERS.md: deploy (B-0), testimonials (B-1), Business Profile (B-2), licence (B-3), proof (B-4), festival dates (B-5), eclipse tour (B-6), Merzouga product (B-7), French DMC page (B-8), `%20` URLs (B-9), GA4 (B-10), staff review (B-11).
