@@ -51,8 +51,8 @@
                                     .hero-home-title { font-size: 48px; line-height: 1.25; }
                                     @media (max-width: 991px) { .hero-home-title { font-size: 36px; } }
                                     @media (max-width: 575px) { .hero-home-title { font-size: 28px; } }
-                                    .hero-home-bg { background-image: url('{{ asset('assets/img/ait-benhaddou-morocco-travel-hero-banner-mobile.webp') }}'); background-size: cover; background-position: center; }
-                                    @media (min-width: 768px) { .hero-home-bg { background-image: url('{{ asset('assets/img/ait-benhaddou-morocco-travel-hero-banner-desktop.webp') }}'); } }
+                                    .hero-home-bg { background-image: url('{{ asset('assets/img/wide.jpeg') }}'); background-size: cover; background-position: center; }
+                                    @media (min-width: 768px) { .hero-home-bg { background-image: url('{{ asset('assets/img/wide.jpeg') }}'); } }
                                 </style>
 
                             </div>

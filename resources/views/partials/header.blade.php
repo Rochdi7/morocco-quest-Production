@@ -325,7 +325,7 @@
             <div class="row justify-content-between align-items-center">
                 <div class="col-xl-3 col-lg-auto">
                     <div class="header-logo d-flex justify-content-between align-items-center">
-                        <a href="{{ url('/') }}"><img src="{{ asset('assets/img/logo-bg-wide.webp') }}"
+                        <a href="{{ url('/') }}"><img src="{{ asset('assets/img/logo-bg-wide-white.webp') }}"
                                 alt="Morocco Quest" class="logo" width="240" height="77"></a>
                         <div class="d-flex align-items-center gap-3">
                             <button class="wc-link2 searchBoxTggler d-lg-none" aria-label="Open Search">

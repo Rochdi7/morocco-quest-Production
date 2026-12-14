@@ -159,7 +159,7 @@
                     <div class="col-xl-3 col-lg-auto">
                         <div class="header-logo d-flex justify-content-between align-items-center">
                             <a href="{{ url('/') }}">
-                                <img src="{{ asset('assets/img/logo-bg-wide.webp') }}" alt="Morocco Quest"
+                                <img src="{{ asset('assets/img/logo-bg-wide-white.webp') }}" alt="Morocco Quest"
                                     class="logo" width="240" height="96">
                             </a>
                             <div class="d-flex align-items-center gap-3">
