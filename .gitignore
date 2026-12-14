@@ -19,3 +19,7 @@ yarn-error.log
 /.idea
 /.vscode
 morocco_quest.sql
+
+# Local AI assistant files
+CLAUDE.md
+.claude/
