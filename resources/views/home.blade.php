@@ -17,23 +17,33 @@
 @php
     $heroDesktop = asset('assets/img/moroccan-spices-colorful-wool-souk-morocco.webp');
     $heroMobile  = asset('assets/img/moroccan-spices-colorful-wool-souk-morocco-mobile.webp');
+    // Same photo as AVIF (48 KB vs 141 KB on mobile). It is the LCP image, so
+    // browsers with AVIF support get it; the WebP files stay as the fallback.
+    $heroDesktopAvif = asset('assets/img/moroccan-spices-colorful-wool-souk-morocco.avif');
+    $heroMobileAvif  = asset('assets/img/moroccan-spices-colorful-wool-souk-morocco-mobile.avif');
 @endphp
 
 @push('preload')
-    <link rel="preload" as="image" type="image/webp" href="{{ $heroMobile }}" media="(max-width: 767px)" fetchpriority="high">
-    <link rel="preload" as="image" type="image/webp" href="{{ $heroDesktop }}" media="(min-width: 768px)" fetchpriority="high">
+    <link rel="preload" as="image" type="image/avif" href="{{ $heroMobileAvif }}" media="(max-width: 767px)" fetchpriority="high">
+    <link rel="preload" as="image" type="image/avif" href="{{ $heroDesktopAvif }}" media="(min-width: 768px)" fetchpriority="high">
 @endpush
 
 @push('scripts')
 <script>window.__pageContext = { page_type: 'home' };</script>
 @endpush
 
+{{-- No Bootstrap JS widget (data-bs-*) exists on the homepage, header or footer.
+     Delete this line if one is ever added here. --}}
+@section('skip_bootstrap_js', '1')
+
 @section('content')
     <main class="main">
         <section class="z-index-common hero-layout1 overflow-clip hero-home-bg">
             <figure class="hero-home-figure">
                 <picture>
+                    <source media="(max-width: 767px)" srcset="{{ $heroMobileAvif }}" width="800" height="1204" type="image/avif">
                     <source media="(max-width: 767px)" srcset="{{ $heroMobile }}" width="800" height="1204" type="image/webp">
+                    <source srcset="{{ $heroDesktopAvif }}" width="1600" height="1204" type="image/avif">
                     <img src="{{ $heroDesktop }}" width="1600" height="1204" fetchpriority="high" decoding="async"
                         alt="Woven sacks of Moroccan spices and dried flowers below colorful hanks of wool and handwoven baskets on a pink souk wall in Morocco">
                 </picture>

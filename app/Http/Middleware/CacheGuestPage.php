@@ -54,9 +54,9 @@ class CacheGuestPage
 
         $html = Cache::get($key);
         if (is_string($html)) {
-            return response($html, 200)
+            return $this->compress($request, response($html, 200)
                 ->header('Content-Type', 'text/html; charset=UTF-8')
-                ->header('X-Page-Cache', 'hit');
+                ->header('X-Page-Cache', 'hit'));
         }
 
         $response = $next($request);
@@ -68,6 +68,44 @@ class CacheGuestPage
         }
 
         $response->headers->set('X-Page-Cache', 'miss');
+
+        return $this->compress($request, $response);
+    }
+
+    /**
+     * Gzip the HTML here instead of leaving it to Apache.
+     *
+     * The shared host's mod_deflate barely compresses (homepage 243 KB -> 64 KB;
+     * normal gzip gives ~31 KB) and its level cannot be set from .htaccess.
+     * mod_deflate leaves responses that already have a Content-Encoding alone.
+     * Only the outgoing copy is compressed — the cache keeps plain HTML — and
+     * clients that do not accept gzip get the page unchanged.
+     */
+    private function compress(Request $request, Response $response): Response
+    {
+        $content = $response->getContent();
+
+        if ($response->getStatusCode() !== 200
+            || ! is_string($content)
+            || $content === ''
+            || $response->headers->has('Content-Encoding')
+            || ! str_contains((string) $response->headers->get('Content-Type'), 'text/html')
+            || ! function_exists('gzencode')
+            || filter_var(ini_get('zlib.output_compression'), FILTER_VALIDATE_BOOLEAN)
+            || (int) ini_get('zlib.output_compression') > 0
+            || ! in_array('gzip', $request->getEncodings(), true)) {
+            return $response;
+        }
+
+        $compressed = gzencode($content, 6);
+        if ($compressed === false) {
+            return $response;
+        }
+
+        $response->setContent($compressed);
+        $response->headers->set('Content-Encoding', 'gzip');
+        $response->headers->set('Content-Length', (string) strlen($compressed));
+        $response->setVary('Accept-Encoding', false);
 
         return $response;
     }

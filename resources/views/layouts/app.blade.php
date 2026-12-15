@@ -330,24 +330,31 @@
         }
     </style>
 
-    {{-- Non-critical CSS (deferred — used by sliders, popups, datepickers, animations) --}}
+    {{-- Non-critical CSS (deferred — used by sliders, popups, datepickers, animations).
+         true = interaction-only: loaded with media="print" so the browser fetches it at
+         the lowest priority. rel=preload fetched all eight at the HIGHEST priority,
+         competing with the hero image on slow 4G. Order is unchanged, so is the cascade. --}}
     @php
         $deferredCss = [
-            'assets/plugins/animate.min.css',
-            'assets/plugins/jquery-ui.min.css',
-            'assets/plugins/magnific-popup.min.css',
-            'assets/plugins/odometer.css',
-            'assets/plugins/swiper-bundle.min.css',
-            'assets/plugins/daterangepicker.css',
-            'assets/css/home.css',
-            'assets/css/new_style.css',
+            'assets/plugins/animate.min.css' => true,
+            'assets/plugins/jquery-ui.min.css' => true,
+            'assets/plugins/magnific-popup.min.css' => true,
+            'assets/plugins/odometer.css' => true,
+            'assets/plugins/swiper-bundle.min.css' => false,
+            'assets/plugins/daterangepicker.css' => true,
+            'assets/css/home.css' => false,
+            'assets/css/new_style.css' => false,
         ];
     @endphp
-    @foreach ($deferredCss as $css)
-        <link rel="preload" as="style" href="{{ asset($css) }}" onload="this.onload=null;this.rel='stylesheet'">
+    @foreach ($deferredCss as $css => $lowPriority)
+        @if ($lowPriority)
+            <link rel="stylesheet" href="{{ asset($css) }}" media="print" onload="this.onload=null;this.media='all'">
+        @else
+            <link rel="preload" as="style" href="{{ asset($css) }}" onload="this.onload=null;this.rel='stylesheet'">
+        @endif
     @endforeach
     <noscript>
-        @foreach ($deferredCss as $css)
+        @foreach (array_keys($deferredCss) as $css)
             <link rel="stylesheet" href="{{ asset($css) }}">
         @endforeach
     </noscript>
@@ -408,7 +415,9 @@
     <script src="{{ asset('assets/js/moment.min.js') }}" defer></script>
     <script src="{{ asset('assets/js/daterangepicker.min.js') }}" defer></script>
     <script src="{{ asset('assets/js/swiper-bundle.min.js') }}" defer></script>
-    <script src="{{ asset('assets/js/bootstrap.min.js') }}" defer></script>
+    @unless (View::hasSection('skip_bootstrap_js'))
+        <script src="{{ asset('assets/js/bootstrap.min.js') }}" defer></script>
+    @endunless
     <script src="{{ asset('assets/js/jquery.magnific-popup.min.js') }}" defer></script>
     <script src="{{ asset('assets/js/gsap.min.js') }}" defer></script>
     <script src="{{ asset('assets/js/ScrollTrigger.min.js') }}" defer></script>

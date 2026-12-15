@@ -40,7 +40,10 @@ class ResponsiveImage
         foreach (self::WIDTHS as $width) {
             $variant = "{$base}-{$width}w.{$ext}";
             if ($disk->exists($variant)) {
-                $sources[] = asset("storage/{$variant}") . " {$width}w";
+                // Encode each segment: a raw space or comma in an uploaded filename
+                // ends the URL early and makes browsers drop the whole srcset.
+                $encoded = implode('/', array_map('rawurlencode', explode('/', $variant)));
+                $sources[] = asset("storage/{$encoded}") . " {$width}w";
             }
         }
 

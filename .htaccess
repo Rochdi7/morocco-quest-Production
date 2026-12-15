@@ -97,6 +97,7 @@
 
     # Images
     ExpiresByType image/webp "access plus 1 year"
+    ExpiresByType image/avif "access plus 1 year"
     ExpiresByType image/jpeg "access plus 1 year"
     ExpiresByType image/png "access plus 1 year"
     ExpiresByType image/gif "access plus 1 year"
@@ -123,7 +124,7 @@
         Header set Cache-Control "public, max-age=31536000, immutable"
     </FilesMatch>
 
-    <FilesMatch "\.(png|jpe?g|gif|webp|svg|ico)$">
+    <FilesMatch "\.(png|jpe?g|gif|webp|avif|svg|ico)$">
         Header set Cache-Control "public, max-age=31536000, immutable"
     </FilesMatch>
 
@@ -205,6 +206,7 @@ Options -Indexes
 # =====================================================
 
 <IfModule mod_mime.c>
+    AddType image/avif .avif
     AddType font/woff .woff
     AddType font/woff2 .woff2
     AddType application/x-font-ttf .ttf
