@@ -14,6 +14,16 @@
      Homepage previously also emitted a hidden-only FAQPage schema with no matching visible content; removed per
      "structured data must represent visible content" — the same 5 Q&As remain live and visible on /faq. --}}
 
+@php
+    $heroDesktop = asset('assets/img/moroccan-spices-colorful-wool-souk-morocco.webp');
+    $heroMobile  = asset('assets/img/moroccan-spices-colorful-wool-souk-morocco-mobile.webp');
+@endphp
+
+@push('preload')
+    <link rel="preload" as="image" type="image/webp" href="{{ $heroMobile }}" media="(max-width: 767px)" fetchpriority="high">
+    <link rel="preload" as="image" type="image/webp" href="{{ $heroDesktop }}" media="(min-width: 768px)" fetchpriority="high">
+@endpush
+
 @push('scripts')
 <script>window.__pageContext = { page_type: 'home' };</script>
 @endpush
@@ -21,10 +31,14 @@
 @section('content')
     <main class="main">
         <section class="z-index-common hero-layout1 overflow-clip hero-home-bg">
-            <figcaption class="visually-hidden" lang="en" aria-hidden="true">
-                A panoramic view of Aït Benhaddou, a UNESCO World Heritage site in Morocco, with its iconic kasbahs under
-                desert sunlight, showcasing private morocco tours and exclusive travel experiences.
-            </figcaption>
+            <figure class="hero-home-figure">
+                <picture>
+                    <source media="(max-width: 767px)" srcset="{{ $heroMobile }}" width="800" height="1204" type="image/webp">
+                    <img src="{{ $heroDesktop }}" width="1600" height="1204" fetchpriority="high" decoding="async"
+                        alt="Woven sacks of Moroccan spices and dried flowers below colorful hanks of wool and handwoven baskets on a pink souk wall in Morocco">
+                </picture>
+                <figcaption>Spices, dyed wool and handwoven baskets in a Moroccan souk</figcaption>
+            </figure>
 
             <div class="container-fluid p-xl-0">
                 <div class="row justify-content-center">
@@ -51,8 +65,10 @@
                                     .hero-home-title { font-size: 48px; line-height: 1.25; }
                                     @media (max-width: 991px) { .hero-home-title { font-size: 36px; } }
                                     @media (max-width: 575px) { .hero-home-title { font-size: 28px; } }
-                                    .hero-home-bg { background-image: url('{{ asset('assets/img/wide.jpeg') }}'); background-size: cover; background-position: center; }
-                                    @media (min-width: 768px) { .hero-home-bg { background-image: url('{{ asset('assets/img/wide.jpeg') }}'); } }
+                                    .hero-home-bg { position: relative; }
+                                    .hero-home-figure { position: absolute; inset: 0; z-index: -1; margin: 0; }
+                                    .hero-home-figure img { width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; }
+                                    .hero-home-figure figcaption { position: absolute; right: 16px; bottom: 12px; max-width: calc(100% - 32px); padding: 4px 10px; border-radius: 4px; background: rgba(0, 0, 0, .6); color: #fff; font-size: 13px; line-height: 1.4; }
                                 </style>
 
                             </div>

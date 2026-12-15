@@ -255,15 +255,8 @@
     {{-- jsdelivr preconnect removed: nothing on this layout loads from it anymore
          (bootstrap-icons are self-hosted) — PSI flagged it as an unused preconnect. --}}
 
-    {{-- LCP hero preload — responsive variants so mobile doesn't fetch the desktop asset --}}
-    <link rel="preload" as="image"
-          href="{{ asset('assets/img/ait-benhaddou-morocco-travel-hero-banner-mobile.webp') }}"
-          media="(max-width: 767px)"
-          fetchpriority="high" />
-    <link rel="preload" as="image"
-          href="{{ asset('assets/img/ait-benhaddou-morocco-travel-hero-banner-desktop.webp') }}"
-          media="(min-width: 768px)"
-          fetchpriority="high" />
+    {{-- Page-specific LCP preloads (the homepage pushes its hero image here) --}}
+    @stack('preload')
 
     {{-- Preload the two latin woff2 files that the inline @font-face uses below.
          Saves a round-trip — the browser starts the font fetch as soon as the
